@@ -28,7 +28,7 @@ A desktop app built with Java Swing that lets a user manage a personal collectio
 
 ## Screenshot
 
-![Running app](docs/img.png)
+![Running app](docs/screenshot.png)
 
 ## UML Class Diagram
 
