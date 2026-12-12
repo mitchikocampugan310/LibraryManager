@@ -1,7 +1,9 @@
 # Personal Library Manager
 
-**Name:** [Your full name]
-**Section:** [Your section]
+**Name:** Mitchiko Campugan
+
+**Section:** G8
+
 **Course:** OOP 1 Final Project
 
 ## Description
