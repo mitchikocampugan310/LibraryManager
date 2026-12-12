@@ -19,7 +19,6 @@ A desktop app built with Java Swing that lets a user manage a personal collectio
 - Borrow and return items (asks for the borrower's name)
 - Input validation: title and author can't be empty, and year must be a whole number from 1450 to the current year
 - Double-click a row to see the item's details
-- [Add your bonus features here if you do them]
 
 ## How to Run
 
